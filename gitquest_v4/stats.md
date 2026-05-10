@@ -1,7 +1,5 @@
 # Stats
 
-# Stats
-
 | Property   | Value         |
 |------------|---------------|
 | health     | 2             |

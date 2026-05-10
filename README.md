@@ -57,7 +57,7 @@ Beobachtung:
 Hier entsteht ein echter Merge-Konflikt, weil `master` und `end` denselben
 Bereich unterschiedlich verändern.
 
-### `gitquest_v4` (Versuch 3.1)
+### `gitquest_v3_1` (Versuch 3.1)
 
 Mein Vorgehen:
 
@@ -76,7 +76,7 @@ Beobachtung:
 Obwohl die `health`-Zeile identisch geändert wurde, blieb im selben Block noch
 ein Konflikt, weil `experience` und `hunger` weiterhin unterschiedlich waren.
 
-### `gitquest_v5` (Versuch 4)
+### `gitquest_v4` (Versuch 4)
 
 Mein Vorgehen:
 
